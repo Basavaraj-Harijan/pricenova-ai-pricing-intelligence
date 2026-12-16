@@ -33,4 +33,4 @@ A full-stack AI-powered pricing intelligence platform combining **E-commerce Pro
 > **Disclaimer**: Predictions are statistical estimates based on historical/sample pricing data, not financial guarantees.
 >
 > ## Dashboard Preview
-![PriceNova Dashboard Preview](screenshots/dashboard-preview.webp)
+![PriceNova Dashboard Preview](screenshots/dashboard-preview.png)
