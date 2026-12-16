@@ -31,3 +31,6 @@ A full-stack AI-powered pricing intelligence platform combining **E-commerce Pro
    Open `frontend/index.html` (or run `npm install && npm run dev` if using Vite).
 
 > **Disclaimer**: Predictions are statistical estimates based on historical/sample pricing data, not financial guarantees.
+>
+> ## Dashboard Preview
+![PriceNova Dashboard Preview](screenshots/dashboard-preview.webp)
